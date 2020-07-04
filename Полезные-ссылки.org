@@ -1,5 +1,3 @@
-#+TITLE: Полезные Ссылки
-
 ** Объяснение алгоритма
 
 1. Knuth's Stanford lecture:
