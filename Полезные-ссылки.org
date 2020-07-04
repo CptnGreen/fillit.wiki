@@ -1,8 +1,8 @@
-** Объяснение алгоритма
+*** Объяснение алгоритма
 
 1. [[https://www.youtube.com/watch?v=_cR9zDlvP88&t=1783s][Knuth's Stanford lecture]] - информация из первых рук
 
-** Чекеры
+*** Чекеры
 
 1. [[https://github.com/jgigault/42FileChecker][42FileChecker]]
 
@@ -10,10 +10,10 @@
 
 3. [[https://github.com/Millon15/fillit_checker][Yet another fillit checker]]
 
-** Генераторы тестов
+*** Генераторы тестов
 
 1. [[https://github.com/jzck/fillit-tests][Random tests]]
 
-** Чужие реализации
+*** Чужие реализации
 
-1. [[https://github.com/pbondoer/42-fillit-bitwise#special-thanks][Some other's results]]
+1. [[https://github.com/pbondoer/42-fillit-bitwise#special-thanks][Some other's results]] - можно посмотреть время работы и сравнить со своим
