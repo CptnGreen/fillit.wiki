@@ -1,0 +1,33 @@
+#+TITLE: Полезные Ссылки
+
+** Объяснение алгоритма
+
+1. Knuth's Stanford lecture:
+
+https://www.youtube.com/watch?v=_cR9zDlvP88&t=1783s
+
+** Чекеры
+
+1. 42FileChecker:
+
+https://github.com/jgigault/42FileChecker
+
+2. Fillit_checker:
+
+https://github.com/anisg/fillit_checker
+
+3. Yet another fillit checker:
+
+https://github.com/Millon15/fillit_checker
+
+** Генераторы тестов
+
+1. Random tests:
+
+https://github.com/jzck/fillit-tests
+
+** Чужие реализации
+
+1. Some other's results:
+
+https://github.com/pbondoer/42-fillit-bitwise#special-thanks
